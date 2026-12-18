@@ -1,0 +1,44 @@
+{
+  "bases": [
+    {
+      "name": "Lisbon",
+      "rent": 950,
+      "cowork": 140,
+      "food": 520,
+      "transport": 45,
+      "internet_mbps": 180,
+      "visa_days": 90,
+      "planned_days": 75
+    },
+    {
+      "name": "Chiang Mai",
+      "rent": 420,
+      "cowork": 90,
+      "food": 310,
+      "transport": 60,
+      "internet_mbps": 220,
+      "visa_days": 60,
+      "planned_days": 58
+    },
+    {
+      "name": "Mexico City",
+      "rent": 780,
+      "cowork": 120,
+      "food": 430,
+      "transport": 35,
+      "internet_mbps": 120,
+      "visa_days": 180,
+      "planned_days": 120
+    },
+    {
+      "name": "Tbilisi",
+      "rent": 560,
+      "cowork": 80,
+      "food": 360,
+      "transport": 25,
+      "internet_mbps": 90,
+      "visa_days": 365,
+      "planned_days": 200
+    }
+  ]
+}
