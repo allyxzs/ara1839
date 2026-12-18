@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="254" viewBox="0 0 760 254"><rect width="760" height="254" fill="#070b14"/><text x="24" y="34" fill="#38bdf8" font-size="20" font-weight="bold">Monthly base cost (demo)</text>
+<text x="24" y="78" fill="#dbeafe" font-size="15">Lisbon</text><rect x="230" y="56" width="460.0" height="34" rx="9" fill="#38bdf8"/><text x="698.0" y="78" fill="#e8eef7" font-size="15">1655.00</text>
+<text x="24" y="124" fill="#dbeafe" font-size="15">Chiang Mai</text><rect x="230" y="102" width="244.6" height="34" rx="9" fill="#38bdf8"/><text x="482.6" y="124" fill="#e8eef7" font-size="15">880.00</text>
+<text x="24" y="170" fill="#dbeafe" font-size="15">Mexico City</text><rect x="230" y="148" width="379.4" height="34" rx="9" fill="#38bdf8"/><text x="617.4" y="170" fill="#e8eef7" font-size="15">1365.00</text>
+<text x="24" y="216" fill="#dbeafe" font-size="15">Tbilisi</text><rect x="230" y="194" width="284.9" height="34" rx="9" fill="#38bdf8"/><text x="522.9" y="216" fill="#e8eef7" font-size="15">1025.00</text>
+</svg>
